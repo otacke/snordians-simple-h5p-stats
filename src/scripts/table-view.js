@@ -233,7 +233,13 @@ class SimpleH5PStatsTableView {
    * @param {Array} [options.filterableColumns] Data keys of columns that should get filter.
    */
   constructor( {
-    config, columns, order, ajaxAction, columnOptionsAction, withDelete = false, filterableColumns = [],
+    config,
+    columns,
+    order,
+    ajaxAction,
+    columnOptionsAction,
+    withDelete = false,
+    filterableColumns = [],
   } ) {
     this.config = config;
     this.columns = columns;
